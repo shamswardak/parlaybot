@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-11-27",
+    "status": "LOSS",
+    "n_legs": 8,
+    "hits": 4,
+    "misses": 3,
+    "voids": 1,
+    "total_american": 398,
+    "model_probability": 0.12595,
+    "failed_legs": [
+      "Dylan Garand 16+ Saves \u2014 only got 8, needed 16",
+      "Brayden Schenn 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Sidney Crosby 1+ Shots on Goal \u2014 only got 0, needed 1"
+    ]
+  }
+]
