@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-11-28",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 6,
+    "misses": 2,
+    "voids": 2,
+    "total_american": 509,
+    "model_probability": 0.09173,
+    "failed_legs": [
+      "K'Andre Miller 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Alex Tuch 2+ Shots on Goal \u2014 only got 1, needed 2"
+    ]
+  }
+]
