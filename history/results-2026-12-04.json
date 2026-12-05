@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-04",
+    "status": "LOSS",
+    "n_legs": 8,
+    "hits": 4,
+    "misses": 2,
+    "voids": 2,
+    "total_american": 248,
+    "model_probability": 0.18045,
+    "failed_legs": [
+      "Jack Quinn 2+ Shots on Goal \u2014 only got 0, needed 2",
+      "Tristan Luneau 1+ Shots on Goal \u2014 only got 0, needed 1"
+    ]
+  }
+]
