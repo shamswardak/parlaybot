@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-05",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 8,
+    "misses": 2,
+    "voids": 0,
+    "total_american": 506,
+    "model_probability": 0.09208,
+    "failed_legs": [
+      "Trevor Zegras 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Marco Rossi 1+ Shots on Goal \u2014 only got 0, needed 1"
+    ]
+  }
+]
