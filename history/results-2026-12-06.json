@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-06",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 5,
+    "misses": 4,
+    "voids": 1,
+    "total_american": 510,
+    "model_probability": 0.09154,
+    "failed_legs": [
+      "James Cook 60+ Rushing Yards \u2014 only got 53, needed 60",
+      "Cutter Gauthier 3+ Shots on Goal \u2014 only got 2, needed 3",
+      "Ridly Greig 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Vince Dunn 1+ Shots on Goal \u2014 only got 0, needed 1"
+    ]
+  }
+]
