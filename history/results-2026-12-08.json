@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-08",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 7,
+    "misses": 3,
+    "voids": 0,
+    "total_american": 462,
+    "model_probability": 0.09934,
+    "failed_legs": [
+      "Kaedan Korczak 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Yaroslav Askarov 20+ Saves \u2014 only got 2, needed 20",
+      "Kirill Kaprizov 1+ Points \u2014 only got 0, needed 1"
+    ]
+  }
+]
