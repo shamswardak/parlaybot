@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-17",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 3,
+    "misses": 6,
+    "voids": 1,
+    "total_american": 500,
+    "model_probability": 0.09314,
+    "failed_legs": [
+      "Seth Jarvis 2+ Shots on Goal \u2014 only got 0, needed 2",
+      "Zayne Parekh 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Cole Hutson 2+ Shots on Goal \u2014 only got 1, needed 2",
+      "Brandon Montour 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Christian McCaffrey 40+ Rushing Yards \u2014 only got 39, needed 40",
+      "Sebastian Aho 1+ Points \u2014 only got 0, needed 1"
+    ]
+  }
+]
