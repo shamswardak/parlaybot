@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-18",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 5,
+    "misses": 4,
+    "voids": 1,
+    "total_american": 584,
+    "model_probability": 0.08168,
+    "failed_legs": [
+      "Matvei Michkov 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Brock Faber 2+ Shots on Goal \u2014 only got 1, needed 2",
+      "Vince Dunn 1+ Shots on Goal \u2014 only got 0, needed 1",
+      "Dylan Larkin 2+ Shots on Goal \u2014 only got 0, needed 2"
+    ]
+  }
+]
