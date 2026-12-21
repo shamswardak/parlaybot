@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-20",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 9,
+    "misses": 1,
+    "voids": 0,
+    "total_american": 376,
+    "model_probability": 0.11734,
+    "failed_legs": [
+      "CeeDee Lamb 55+ Receiving Yards \u2014 only got 21, needed 55"
+    ]
+  }
+]
