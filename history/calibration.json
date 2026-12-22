@@ -1,9 +1,9 @@
 {
   "counts": {
     "ALL:0": 2,
-    "ALL:1": 186,
-    "ALL:2": 400,
-    "ALL:3": 56,
+    "ALL:1": 190,
+    "ALL:2": 403,
+    "ALL:3": 59,
     "ALL:4": 19,
     "MLB:0": 2,
     "MLB:1": 49,
@@ -11,12 +11,12 @@
     "MLB:3": 30,
     "MLB:4": 9,
     "NFL:1": 17,
-    "NFL:2": 71,
-    "NFL:3": 7,
+    "NFL:2": 72,
+    "NFL:3": 8,
     "NFL:4": 10,
-    "NHL:1": 120,
-    "NHL:2": 199,
-    "NHL:3": 19
+    "NHL:1": 124,
+    "NHL:2": 201,
+    "NHL:3": 21
   },
   "observed": {
     "ALL:0": {
@@ -25,19 +25,19 @@
       "predicted": 0.6606
     },
     "ALL:1": {
-      "actual": 0.7043,
-      "n": 186,
+      "actual": 0.7105,
+      "n": 190,
       "predicted": 0.7645
     },
     "ALL:2": {
-      "actual": 0.755,
-      "n": 400,
-      "predicted": 0.7983
+      "actual": 0.7568,
+      "n": 403,
+      "predicted": 0.7982
     },
     "ALL:3": {
-      "actual": 0.875,
-      "n": 56,
-      "predicted": 0.849
+      "actual": 0.8814,
+      "n": 59,
+      "predicted": 0.8482
     },
     "ALL:4": {
       "actual": 0.7895,
@@ -75,14 +75,14 @@
       "predicted": 0.7732
     },
     "NFL:2": {
-      "actual": 0.831,
-      "n": 71,
-      "predicted": 0.8005
+      "actual": 0.8333,
+      "n": 72,
+      "predicted": 0.8004
     },
     "NFL:3": {
       "actual": 1.0,
-      "n": 7,
-      "predicted": 0.8424
+      "n": 8,
+      "predicted": 0.8413
     },
     "NFL:4": {
       "actual": 0.7,
@@ -90,27 +90,27 @@
       "predicted": 0.8758
     },
     "NHL:1": {
-      "actual": 0.6667,
-      "n": 120,
-      "predicted": 0.7679
+      "actual": 0.6774,
+      "n": 124,
+      "predicted": 0.7677
     },
     "NHL:2": {
-      "actual": 0.7085,
-      "n": 199,
-      "predicted": 0.7949
+      "actual": 0.7114,
+      "n": 201,
+      "predicted": 0.7948
     },
     "NHL:3": {
-      "actual": 0.7895,
-      "n": 19,
-      "predicted": 0.847
+      "actual": 0.8095,
+      "n": 21,
+      "predicted": 0.8458
     }
   },
   "shifts": {
-    "ALL:1": -0.14928,
-    "ALL:2": -0.16671,
+    "ALL:1": -0.13626,
+    "ALL:2": -0.16016,
     "MLB:2": -0.04234,
-    "NFL:2": 0.05332,
-    "NHL:1": -0.18868,
-    "NHL:2": -0.23265
+    "NFL:2": 0.0584,
+    "NHL:1": -0.17364,
+    "NHL:2": -0.22635
   }
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-21",
+    "status": "WIN",
+    "n_legs": 10,
+    "hits": 10,
+    "misses": 0,
+    "voids": 0,
+    "total_american": 480,
+    "model_probability": 0.09628,
+    "failed_legs": []
+  }
+]
