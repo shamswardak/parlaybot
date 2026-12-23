@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-22",
+    "status": "LOSS",
+    "n_legs": 10,
+    "hits": 8,
+    "misses": 1,
+    "voids": 1,
+    "total_american": 544,
+    "model_probability": 0.08672,
+    "failed_legs": [
+      "Mark Stone 1+ Shots on Goal \u2014 only got 0, needed 1"
+    ]
+  }
+]
