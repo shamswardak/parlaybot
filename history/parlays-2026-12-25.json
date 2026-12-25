@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-25",
+    "n_legs": 4,
+    "n_games": 2,
+    "total_american": -119,
+    "total_decimal": 1.841,
+    "model_probability": 0.43026,
+    "implied_probability": 0.54319,
+    "expected_value": 0.7921,
+    "notes": [
+      "4 legs, not 10 \u2014 the slate ran out of legs meeting this ticket's criteria even after loosening."
+    ],
+    "legs": [
+      {
+        "sport": "NFL",
+        "game": "LA @ SEA",
+        "player": "Emanuel Wilson",
+        "player_id": "00-0038797",
+        "stat_key": "rushing_yards",
+        "team": "SEA",
+        "market": "Rushing Yards",
+        "threshold": 5,
+        "selection": "Emanuel Wilson 5+ Rushing Yards",
+        "est_price": -616,
+        "model_prob": 0.8116,
+        "raw_hit_rate": 0.8,
+        "record": "8/8 L8 \u00b7 12/15 L15 \u00b7 22/28 season",
+        "streak": 9,
+        "opponent": "LA",
+        "current_games": 10,
+        "prior_season_only": false,
+        "stale_trend": false,
+        "confidence": 0.901,
+        "notes": [
+          "9-game streak",
+          "volatile role",
+          "calibrated 80%\u219281%"
+        ]
+      },
+      {
+        "sport": "NFL",
+        "game": "BUF @ DEN",
+        "player": "DJ Moore",
+        "player_id": "00-0034827",
+        "stat_key": "receptions",
+        "team": "BUF",
+        "market": "Receptions",
+        "threshold": 2,
+        "selection": "DJ Moore 2+ Receptions",
+        "est_price": -565,
+        "model_prob": 0.8016,
+        "raw_hit_rate": 0.8,
+        "record": "8/8 L8 \u00b7 12/15 L15 \u00b7 24/31 season",
+        "streak": 8,
+        "opponent": "DEN",
+        "current_games": 12,
+        "prior_season_only": false,
+        "stale_trend": false,
+        "confidence": 0.941,
+        "notes": [
+          "8-game streak",
+          "volatile role",
+          "calibrated 79%\u219280%"
+        ]
+      },
+      {
+        "sport": "NFL",
+        "game": "BUF @ DEN",
+        "player": "Pat Bryant",
+        "player_id": "00-0040134",
+        "stat_key": "receiving_yards",
+        "team": "DEN",
+        "market": "Receiving Yards",
+        "threshold": 20,
+        "selection": "Pat Bryant 20+ Receiving Yards",
+        "est_price": -576,
+        "model_prob": 0.8038,
+        "raw_hit_rate": 0.8667,
+        "record": "8/8 L8 \u00b7 13/15 L15 \u00b7 19/25 season",
+        "streak": 8,
+        "opponent": "BUF",
+        "current_games": 10,
+        "prior_season_only": false,
+        "stale_trend": false,
+        "confidence": 0.892,
+        "notes": [
+          "8-game streak",
+          "volatile role",
+          "calibrated 79%\u219280%"
+        ]
+      },
+      {
+        "sport": "NFL",
+        "game": "LA @ SEA",
+        "player": "Puka Nacua",
+        "player_id": "00-0039075",
+        "stat_key": "receptions",
+        "team": "LA",
+        "market": "Receptions",
+        "threshold": 6,
+        "selection": "Puka Nacua 6+ Receptions",
+        "est_price": -682,
+        "model_prob": 0.8228,
+        "raw_hit_rate": 0.8,
+        "record": "7/8 L8 \u00b7 12/15 L15 \u00b7 21/26 season",
+        "streak": 6,
+        "opponent": "SEA",
+        "current_games": 7,
+        "prior_season_only": false,
+        "stale_trend": false,
+        "confidence": 0.871,
+        "notes": [
+          "6-game streak",
+          "volatile role",
+          "calibrated 81%\u219282%"
+        ]
+      }
+    ]
+  }
+]
