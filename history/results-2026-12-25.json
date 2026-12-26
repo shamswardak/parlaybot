@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Daily Ticket",
+    "date": "2026-12-25",
+    "status": "PENDING",
+    "n_legs": 4,
+    "hits": 3,
+    "misses": 0,
+    "voids": 1,
+    "total_american": -119,
+    "model_probability": 0.43026,
+    "failed_legs": []
+  }
+]
